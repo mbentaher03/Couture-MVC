@@ -1,0 +1,1 @@
+<?php header("Location: enregistrer_tissu.php"); ?>
